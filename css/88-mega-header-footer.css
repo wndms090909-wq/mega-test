@@ -1,0 +1,168 @@
+/* 메가커피 메인색상, 글자색상 */
+:root {
+    --maincolor: #fdd000;
+    --maintextcolor: #1c1c1b;
+}
+
+.inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    /* background: rgba(148, 148, 148, 0.3); */
+}
+
+/* header */
+header {
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 200px;
+    /* padding: 25px 0; */
+}
+
+.logo img {
+    width: 100%;
+}
+
+.main-menu {
+    display: flex;
+}
+
+.main-menu>li {
+    text-align: center;
+    position: relative;
+}
+
+.main-menu>li:hover {
+    background: var(--maincolor);
+}
+
+.main-menu>li:hover .depth1 {
+    background: var(--maincolor);
+}
+
+.main-menu>li>a {
+    display: block;
+    width: 115px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 100px;
+}
+
+/* depth1 서브메뉴 숨기기 */
+.depth1 {
+    display: none;
+    position: absolute;
+    line-height: 2;
+    padding: 30px 0 0px;
+    /* background:rgba(0,255,0,0.1); */
+    width: 100%;
+    height: 200px;
+    box-sizing: border-box;
+}
+
+.main-menu:hover .depth1 {
+    display: block;
+
+}
+
+.sns-list {
+    display: flex;
+    gap: 10px;
+}
+
+.sns-list>li {}
+
+.sns-list>li>a {
+    display: flex;
+    width: 39px;
+    height: 39px;
+    border: 2px solid var(--maintextcolor);
+    border-radius: 50%;
+    /* 이미지를 위아래, 좌우 가운데 보내기 */
+    /* 좌우 */
+    justify-content: center;
+    /* 위아래 */
+    align-items: center;
+    background: #fff;
+}
+
+.sns-list>li>a:hover {
+    background: var(--maincolor);
+    border-color: transparent;
+}
+
+/* main */
+main {
+    height: 500px;
+}
+
+/* footer */
+footer {}
+
+.footer-top {
+    background: var(--maincolor);
+    padding: 20px 0;
+}
+
+.util-menu {
+    display: flex;
+    gap: 20px;
+}
+
+.util-menu>li>a {
+    font-weight: 600;
+}
+
+.util-menu>li>a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background: var(--maintextcolor);
+    padding: 60px 0;
+    color: #aaa;
+}
+
+.footer-bottom>.inner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bottom>.inner>.footer-bottom-left>div {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.footer-bottom-left>div>img {
+    width: 200px;
+}
+
+.footer-bottom-left>address {
+    margin-top: 20px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.footer-bottom-left>address strong {
+    color: #fff;
+}
+
+.sitemap {
+    display: flex;
+    gap: 30px;
+}
+
+.sitemap .depth1 {
+    display: block;
+    /* position:static - 상태 취소하고 원상태 */
+    position: static;
+}
